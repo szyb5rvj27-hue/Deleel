@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دليل التربية الخاصة - الموصل</title>
+<meta name="claude:search" content="نموذج أولي لدليل مراكز التربية الخاصة والتوحد والنطق في الموصل. يبحث المستخدم ويفلتر حسب الحالة ويفتح صفحة كل مركز، وبيه خطوات للأهل. المعلومات غير مؤكدة.">
+<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f7f5ff;--card:#fff;--ink:#211c45;--mute:#69648a;--main:#5b45d6;--on:#fff;--soft:#ece8ff;--warn:#fff0cf;--wi:#7a5200;--line:#e6e1f7}
+@media (prefers-color-scheme:dark){:root{--bg:#121022;--card:#1d1a33;--ink:#efedff;--mute:#aaa5cc;--main:#a996ff;--on:#17122f;--soft:#2c2750;--warn:#3d3113;--wi:#ffdc85;--line:#2f2a50}}
+*{box-sizing:border-box;margin:0}body{background:var(--bg);color:var(--ink);font:16px/1.7 Tajawal,sans-serif;max-width:480px;margin:auto;padding:14px 14px 104px}
+header{background:linear-gradient(135deg,#4c35c9,#7b5cf0 60%,#c05fb8);color:#fff;border-radius:26px;padding:22px 20px;margin-bottom:16px;position:relative;overflow:hidden}
+header::after{content:"";position:absolute;width:150px;height:150px;border-radius:50%;background:#ffc85c;opacity:.35;left:-40px;top:-60px}
+h1{font-size:27px;font-weight:800;line-height:1.3}h2{font-size:18px;font-weight:800;margin:4px 0}p.s{color:var(--mute);font-size:14px}
+input,button,.btn{font:inherit;border:0;border-radius:16px;padding:11px 16px}
+input{width:100%;background:var(--card);color:var(--ink);border:1.5px solid var(--line);margin:6px 0}
+button{background:var(--card);color:var(--ink);cursor:pointer}button[aria-pressed=true]{background:var(--main);color:var(--on)}
+button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #ffb43a;outline-offset:2px}
+.chips{display:flex;gap:8px;overflow-x:auto;padding:4px 0 12px}.chips button{white-space:nowrap;border:1.5px solid var(--line);border-radius:99px;padding:6px 16px}
+.card{display:block;width:100%;text-align:right;background:var(--card);border:1px solid var(--line);border-radius:22px;padding:16px;margin-bottom:12px;box-shadow:0 6px 18px #2a1a7010}
+.tag{display:inline-block;background:var(--warn);color:var(--wi);border-radius:99px;padding:0 10px;font-size:12px;margin-top:6px}
+.pill{display:inline-block;background:var(--soft);border-radius:99px;padding:0 10px;font-size:13px;margin:4px 0 0 4px}
+.btn{display:inline-block;background:var(--main);color:var(--on);text-decoration:none;margin:8px 0 0 6px;font-weight:500}
+nav{position:fixed;bottom:0;left:0;right:0;max-width:480px;margin:auto;display:flex;background:var(--card);border-top:1px solid var(--line);border-radius:24px 24px 0 0;padding:8px 6px 12px}
+nav button{flex:1;background:none;font-size:11px;padding:6px 0;display:flex;flex-direction:column;align-items:center;gap:2px;color:var(--mute)}
+nav svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+nav button[aria-pressed=true]{background:var(--soft);color:var(--main);font-weight:800}
+ol{padding-inline-start:0;list-style:none;counter-reset:s}li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:12px;margin-bottom:10px}
+li::before{content:counter(s);display:inline-grid;place-items:center;width:26px;height:26px;border-radius:50%;background:var(--main);color:var(--on);margin-inline-end:8px;font-size:13px}
+
+header,#wl{background-size:220% 220%!important;animation:flow 8s ease infinite alternate}
+@keyframes flow{from{background-position:0 0}to{background-position:100% 100%}}
+header::after{animation:float 5s ease-in-out infinite alternate}
+@keyframes float{to{transform:translate(70px,45px) scale(1.25)}}
+header h1,#wl h1,#wl p,#go{animation:up .8s ease both}header p{animation:up .8s .2s ease both}
+#wl p{animation-delay:.3s}#go{animation-delay:.7s}
+.card,li{animation:up .5s ease both}
+.card:nth-child(2),li:nth-child(2){animation-delay:.08s}.card:nth-child(3),li:nth-child(3){animation-delay:.16s}.card:nth-child(n+4),li:nth-child(n+4){animation-delay:.24s}
+@keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
+button,.btn{transition:transform .15s}button:active,.btn:active{transform:scale(.95)}
+nav button[aria-pressed=true] svg{animation:hop .5s ease}
+@keyframes hop{40%{transform:translateY(-6px)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style><link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon-180.png">
+<meta name="theme-color" content="#4c35c9">
+</head><body>
+<div id="wl" role="dialog" aria-label="ترحيب" style="position:fixed;inset:0;z-index:9;overflow:auto;display:flex;text-align:center;padding:28px;background:linear-gradient(160deg,#4c35c9,#7b5cf0 60%,#c05fb8);color:#fff"><div style="margin:auto;max-width:360px"><h1>الاختلاف مو نقص</h1><p style="margin:18px 0;font-size:18px">ذوو الاحتياجات الخاصة إلهم حق يتعلمون ويندمجون ويحلمون مثل الكل. كل طفل يتقدم بطريقته وبوقته، ودعمك وصبرك يفرق هواي.</p><p>ولكل أب وأم: أنتم مو وحدكم.</p><button id="go" style="margin-top:28px;background:#fff;color:#4c35c9;font-weight:800;min-width:180px">ادخل</button></div></div>
+<header><h1>دليل التربية الخاصة</h1><p>كل طفل إله طريقه · الموصل</p></header>
+<main id="v"></main>
+<nav><button id="n1"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6 7-11a7 7 0 10-14 0c0 5 7 11 7 11z"/><circle cx="12" cy="10" r="2.5"/></svg>المراكز</button><button id="n6"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 4h6v3H9zM7 5H5v16h14V5h-2M8 14l3 3 5-6"/></svg>التقييم</button><button id="n3"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 15-5 16 0"/></svg>المشخصين</button><button id="n4"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"/></svg>الدعم</button><button id="n5"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l9-3 9 3-9 3zM7 8v6c3 3 7 3 10 0V8"/></svg>الكورسات</button><button id="n2"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M15 9l-2 5-4 1 2-5z"/></svg>منين أبدي؟</button></nav>
+<script>
+const D=[
+{n:"مركز الحنان",a:"حي الأمن، قرب محطة تعبئة القاهرة",t:["توحد","داون","صعوبات تعلم","نطق"],p:["07751337815"],u:"https://www.facebook.com/p/%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%AD%D9%86%D8%A7%D9%86-%D9%84%D9%84%D8%AA%D9%88%D8%AD%D8%AF-%D9%88-%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9-100093851766951/"},
+{n:"مركز السند",a:"حي الأندلس",t:["توحد","داون","صعوبات تعلم","نطق"],p:["07719953639","07516775471"],u:"https://www.facebook.com/p/%D9%85%D8%B1%D9%83%D8%B2-%D8%A7%D9%84%D8%B3%D9%86%D8%AF-%D9%84%D9%84%D8%AA%D9%88%D8%AD%D8%AF-%D9%88%D8%B0%D9%88%D9%8A-%D8%A7%D9%84%D8%A7%D8%AD%D8%AA%D9%8A%D8%A7%D8%AC%D8%A7%D8%AA-%D8%A7%D9%84%D8%AE%D8%A7%D8%B5%D8%A9-100090474848112/"},
+{n:"مركز دار العطاء",a:"حي العربي",t:["توحد","نطق"],p:["07511112276"],u:"https://www.facebook.com/p/%D9%85%D8%B1%D9%83%D8%B2-%D8%AF%D8%A7%D8%B1-%D8%A7%D9%84%D8%B9%D8%B7%D8%A7%D8%A1-%D9%84%D9%84%D8%AA%D9%88%D8%AD%D8%AF-%D9%88%D8%AA%D8%A3%D8%AE%D8%B1-%D8%A7%D9%84%D9%86%D8%B7%D9%82-%D9%81%D8%B1%D8%B9-%D8%A7%D9%84%D9%85%D9%88%D8%B5%D9%84-61568646071435/"},
+{n:"وحدة الدعم النفسي لأطفال طيف التوحد",a:"جامعة الموصل",t:["توحد","تشخيص"],p:[],u:"https://uomosul.edu.iq/%D9%88%D8%AD%D8%AF%D8%A9-%D8%A7%D9%84%D8%AF%D8%B9%D9%85-%D8%A7%D9%84%D9%86%D9%81%D8%B3%D9%8A-%D9%84%D8%A7%D8%B7%D9%81%D8%A7%D9%84-%D8%B7%D9%8A%D9%81-%D8%A7%D9%84%D8%AA%D9%88%D8%AD%D8%AF/"},
+{n:"معهد الطفولة السعيدة",a:"الموصل (العنوان يحتاج تأكيد)",t:["توحد","صعوبات تعلم"],p:[],u:"https://www.facebook.com/markazaltufulih/"},
+{n:"Medical Center لتقوية السمع",a:"سايدين البلديات، مقابل منتزه الكفاءات",t:["سمعيات","وسائل وأجهزة"],p:["07702811655"],u:"https://www.facebook.com/p/Medical-Center-%D9%84%D8%AA%D9%82%D9%88%D9%8A%D8%A9-%D8%A7%D9%84%D8%B3%D9%85%D8%B9-100063545065882/"},
+{n:"معهد الأمل للصم والبكم",a:"الموصل (العنوان يحتاج تأكيد)",t:["صم وبكم","حكومي"],p:[],u:"https://www.youtube.com/watch?v=Uwet2krrhrA"},
+{n:"معهد الرجاء لذوي الاحتياجات الخاصة",a:"الموصل (العنوان يحتاج تأكيد)",t:["حكومي"],p:[],u:"https://www.youtube.com/watch?v=Uwet2krrhrA"},
+{n:"معهد التأهيل المهني",a:"الموصل (العنوان يحتاج تأكيد)",t:["حكومي"],p:[],u:"https://uomosul.edu.iq/%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D9%85%D9%86-%D9%82%D8%B3%D9%85-%D9%87%D9%86%D8%AF%D8%B3%D8%A9-%D8%A7%D8%AA%D9%84%D8%AA%D8%B9%D8%AF%D9%8A%D9%86-%D8%A7%D9%84%D9%89-%D9%85%D8%B9%D9%87%D8%AF-%D8%A7%D9%84/"},
+{n:"مركز فخري الدباغ (العيادة اليومية، صحة نفسية)",a:"الموصل (العنوان يحتاج تأكيد)",t:["حكومي"],p:[],u:"https://kalimaiq.com/news/details/71785"}];
+const F=["الكل","توحد","نطق","صعوبات تعلم","داون","تشخيص","وسائل وأجهزة","صم وبكم","حكومي"],$=i=>document.getElementById(i),v=$("v");
+let f="الكل",q="";const badge='<span class="tag">غير مؤكدة</span>';
+function tab(a){["n1","n2","n3","n4","n5","n6"].forEach(i=>$(i).setAttribute("aria-pressed",i===a))}
+const R=[
+[/انتحر|اموت|أموت|أذي|اذي|اختناق|يختنق|تشنج|نوبة|طوار|ما يتنفس/,"هذا ما ينتظر. روح هسه لأقرب طوارئ أو اتصل بالإسعاف، ولا تبقى وحدك، خلي شخص تثق بيه وياك."],
+[/تعبان|تعبت|خايف|خايفة|قلق|ضايج|ما اكدر|ما أكدر/,"تعبك حقيقي، ورعاية طفل محتاج متابعة مو سهلة. احچي ويا شخص قريب منك، وإذا الضغط مستمر راجع مختص نفسي. وأنت مو وحدك."],
+[/توحد/,"التوحد يحتاج تقييم من مختص، وما ينعرف من علامة وحدة. ابدي بطبيب أطفال، وشوف المراكز بتبويب (المراكز)."],
+[/نطق|كلام|يحجي|يحچي|يتكلم/,"تأخر الكلام يحتاج فحص سمع وتقييم نطق. لا تنتظر وتگول يحچي بعدين."],
+[/تشخيص|افحص|أفحص/,"تكدر تبدي بطبيب أطفال، وبعدها تقييم من مختص. شوف فلتر (تشخيص) بتبويب المراكز."],
+[/سعر|اسعار|أسعار|كلفة|بيش/,"الأسعار بعدها ما مدققة، اتصل بالمركز واسأله."],
+[/مركز|عنوان|وين/,"المراكز بتبويب (المراكز)، وتكدر تفلترها حسب الحالة. معلوماتها غير مؤكدة، فاتصل قبل ما تروح."]];
+const H=[["bot","هلا بيك. أني بوت آلي، أجاوب على أسئلة بسيطة ومو طبيب. شنو سؤالك؟"]];
+function bot(){tab("n4");v.innerHTML='<div id="ch"></div><form id="bf"><input id="bi" aria-label="سؤالك" placeholder="اكتب سؤالك"><button class="btn">دز</button></form>';
+H.forEach(([w,t])=>{const d=document.createElement("div");d.className="card";if(w==="me"){d.style.background="var(--main)";d.style.color="var(--on)"}d.textContent=t;$("ch").append(d)});
+$("bf").onsubmit=e=>{e.preventDefault();const t=$("bi").value.trim();if(!t)return;const m=R.find(x=>x[0].test(t));H.push(["me",t],["bot",m?m[1]:"ما عندي جواب لهذا السؤال. جرّب تسأل عن التوحد أو النطق أو التشخيص، أو اسأل مختص."]);bot();scrollTo(0,document.body.scrollHeight)}}
+const C=[
+["تنمية التواصل عند طفل التوحد",[["انزل لمستواه","اگعد گدامه وناديه باسمه. لا تجبره يباوع بعيونك."],["احچي قليل وواضح","جمل قصيرة مثل: هات الكرة. وانتظر كم ثانية قبل لا تعيد."],["ابدي من اهتمامه","العب باللي يحبه وشاركه، وخليه يطلب بكلمة أو إشارة أو صورة."],["شجّع المحاولة","أي محاولة تواصل تستاهل مدح، حتى لو مو كاملة."]]],
+["المهارات الحركية الدقيقة بالبيت",[["العجين","يعصر ويدحرج ويقطع، بإشرافك."],["الملاقط","يثبت ملاقط الغسيل على حافة علبة."],["ورق وألوان","يمزق ورق ويلزگه، ويخربش بأقلام شمعية عريضة."],["السلامة أولاً","10 دقايق تكفي، بدون إجبار. ابعد القطع الصغيرة حتى ما يبلعها."]]],
+["دعم النطق واللغة",[["افحص السمع","أول خطوة إذا الكلام متأخر."],["سمّي الأشياء","احچي وياه وقت الأكل واللبس: هذا خبز، هذا قميص."],["أعطيه خيار","تريد مي لو حليب؟ وانتظر جوابه."],["وسّع كلامه","إذا گال: سيارة، گل: سيارة حمرة. وقلل الشاشة."]]],
+["فرط الحركة وتشتت الانتباه",[["روتين واضح","وقت ثابت للنوم والأكل واللعب، وجدول بالصور."],["طلب واحد","أعطيه خطوة وحدة، ومن يخلصها أعطيه اللي بعدها."],["استراحات حركة","قسّم الدرس لفترات قصيرة وبينها حركة."],["امدح فوراً","گله شنو سوى زين: قعدت وخلصت، عاشت ايدك."]]],
+["صعوبات التعلم",[["خطوات صغيرة","قسّم الواجب وابدي بالأسهل."],["أكثر من حاسة","يكتب الحرف بالرمل، يگوله، ويسمعه."],["لا تقارن","قارنه بنفسه قبل أسبوع، مو بأخوه."],["تعاون ويا المعلم","اتفقوا على طريقة وحدة ووقت إضافي إذا يحتاج."]]],
+["متلازمة داون",[["التعلم بالصورة","وريه قبل لا تشرحله، واستخدم صور."],["كرر بهدوء","التكرار اليومي باللعب يثبّت المهارة."],["متابعة صحية","راجع الطبيب دورياً لفحص القلب والسمع والنظر والغدة."],["خليه يحاول","لا تسوي كلشي بداله."]]],
+["مهارات الحياة اليومية",[["اللبس","ابدي بملابس واسعة، وخليه يكمل آخر خطوة أول."],["الأكل","ملعقة سهلة المسك، وتقبّل شوية فوضى."],["الحمام","أوقات ثابتة وتشجيع، بدون عقاب."],["الترتيب","مكان واضح لكل غرض ويا صورة."]]],
+["فهم السلوك",[["دوّر السبب","سجّل شنو صار قبل السلوك وبعده."],["علمه بديل","إشارة أو صورة يطلب بيها بدل الصراخ."],["نبّهه قبل التغيير","گله: بعد خمس دقايق نطلع."],["لا تضرب","الضرب يأذي وما يعلّم المهارة. اطلب مختص إذا السلوك يأذيه أو يأذي غيره."]]],
+["دعم الأهل",[["اطلب مساعدة","وزّعوا المسؤولية بالعائلة."],["وقت إلك","حتى لو ربع ساعة باليوم."],["أهالي مثلك","تبادل الخبرة ويه أهالي ثانين يخفف."],["إخوته","خصص وقت لإخوته واشرحلهم ببساطة."]]],
+["الصم وضعاف السمع",[["افحص السمع مبكراً","إذا ما يلتفت للصوت أو تأخر كلامه، راجع مختص سمع بأسرع وقت."],["تواصل بصري","انتبهه بلمسة خفيفة، وخلي وجهك بالضوء وگدامه."],["لغة الإشارة","تعلموها كعائلة وابدوا بكلمات يومية من مختص أو معهد. الإشارة تختلف بين البلدان."],["السماعة والقوقعة","إذا عنده جهاز، التزم بمواعيد البرمجة وتدريب السمع."],["دمجه بالحچي","خليه يعرف شنو دتحچون حوله، ولا تگله بعدين أگلك."]]]];
+function courses(){tab("n5");v.innerHTML='<h2>كورسات للأهل</h2><p class="s">تدريبية ومساعدة، وما تغني عن المختص.</p><div id="cl"></div>';
+C.forEach(([n,L])=>{const c=document.createElement("div");c.className="card";c.innerHTML=`<h2>${n}</h2><span class="tag">مجاني · بانتظار مراجعة مختص</span>${L.map(([t,x],i)=>`<details style="margin-top:10px"><summary>الدرس ${i+1}: ${t}</summary><p>${x}</p></details>`).join("")}`;$("cl").append(c)});const w=document.createElement("p");w.className="s";w.textContent="إذا الطفل فقد كلمات أو مهارات كان يعرفها، راجع طبيب بأسرع وقت.";$("cl").append(w)}
+const M={"سنة ونص":["يأشر حتى يراويك شي يعجبه","يحاول يگول 3 كلمات أو أكثر غير ماما وبابا","ينفذ طلب بسيط بدون إشارة","يمشي وحده بدون ما يلزم","يخربش بالقلم","يبتعد عنك ويرجع يباوع إنك قريب"],
+"سنتين":["يجمع كلمتين مثل: أريد مي","يأشر على جزئين من جسمه على الأقل","يأشر على صور بالكتاب من تسأله","ينتبه إذا غيره متأذي أو ضايج","يركض","ياكل بالملعقة"],
+"3 سنوات":["يتبادل الحچي وياك مرتين ورا بعض","يسأل: منو، شنو، وين، ليش","يگول اسمه من تسأله","أغلب الوقت كلامه مفهوم","يلاحظ الأطفال ويلعب وياهم","يلبس بعض ملابسه وحده"],
+"4 سنوات":["يحچي جمل من 4 كلمات أو أكثر","يحچي عن شي صار وياه باليوم","يمثّل أدوار باللعب","يواسي اللي متأذي","يلزم القلم بأصابعه مو بقبضة إيده","أغلب الوقت يلگف طوبة كبيرة"],
+"5 سنوات":["يحچي قصة بيها حدثين على الأقل","يعدّ للعشرة","ينتظر دوره ويتبع قواعد اللعبة","ينتبه على نشاط من 5 إلى 10 دقايق","يزرر بعض الدگم","ينط على رجل وحدة"]};
+function check(){tab("n6");v.innerHTML='<h2>متابعة تطور طفلك</h2><p class="s">هذا مو تشخيص. اختار آخر عمر وصله الطفل، وجاوب حسب ما تشوفه. ما ينحفظ أي جواب.</p><button class="btn" id="tr" style="margin-bottom:12px">متابعة التحسن بعد المعهد</button> <button class="btn" id="pt" style="margin-bottom:12px">خطة أسبوعية (أسلوب بورتاج)</button><div class="chips" id="ag"></div><div id="qs"></div>';
+Object.keys(M).forEach(g=>{const b=document.createElement("button");b.textContent=g;b.onclick=()=>ask(g);$("ag").append(b)});$("tr").onclick=track;$("pt").onclick=()=>plan()}
+function ask(g){[...$("ag").children].forEach(b=>b.setAttribute("aria-pressed",b.textContent===g));
+const Q=[...M[g],"ماكو: ما فقد أي كلام أو مهارة كان يعرفها"],A=[];const box=$("qs");box.innerHTML="";
+Q.forEach((t,i)=>{const c=document.createElement("div");c.className="card";const p=document.createElement("p");p.textContent=i===Q.length-1?"هل بقى محافظ على كل كلامه ومهاراته (ما فقد شي)؟":t;c.append(p);
+["نعم","مو متأكد","لا"].forEach(a=>{const b=document.createElement("button");b.className="pill";b.textContent=a;b.onclick=()=>{A[i]=a;c.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b));$("res").textContent=""};c.append(b)});box.append(c)});
+const go=document.createElement("button");go.className="btn";go.textContent="شوف النتيجة";const res=document.createElement("div");res.id="res";res.style.marginTop="12px";res.setAttribute("aria-live","polite");
+go.onclick=()=>{res.className="card";if(Q.some((_,i)=>!A[i])){res.textContent="جاوب على كل الأسئلة أول.";return}
+const no=M[g].filter((_,i)=>A[i]!=="نعم"),lost=A[Q.length-1]!=="نعم";
+res.textContent=lost?"فقدان كلام أو مهارة، أو الشك بيه، يحتاج مراجعة طبيب بأسرع وقت.":no.length?"راجع طبيب أطفال أو مختص واحچي وياه عن هاي النقاط: "+no.join("، ")+".":"إجاباتك تبين المهارات المذكورة موجودة. استمر بالمتابعة، وإذا عندك قلق راجع مختص حتى لو الإجابات زينة.";res.scrollIntoView({behavior:"smooth"})};
+box.append(go,res);const n=document.createElement("p");n.className="s";n.textContent="مختارات مترجمة بتصرف من قوائم مراحل التطور لمراكز CDC الأمريكية، بانتظار مراجعة مختص.";box.append(n)}
+const SK=["يطلب اللي يريده","ينفذ التعليمات","ينتبه على النشاط","ياكل ويلبس","يستخدم إيده (قلم، ملعقة، دگم)","يتفاعل ويه الآخرين"],LV=["يحتاج مساعدة كاملة","بمساعدة قليلة","وحده"];
+let P=[];try{P=JSON.parse(localStorage.getItem("progress"))||[]}catch(e){}
+function keep(){try{localStorage.setItem("progress",JSON.stringify(P));return true}catch(e){return false}}
+function add(box,tag,text,cls){const el=document.createElement(tag);el.textContent=text;if(cls)el.className=cls;box.append(el);return el}
+function track(msg){tab("n6");v.innerHTML='';add(v,"h2","متابعة التحسن");add(v,"p","قيّم طفلك كل أسبوعين بنفس الظروف. ينحفظ بجهازك بس.","s");if(typeof msg==="string")add(v,"p",msg,"s");
+const A=[];SK.forEach((k,i)=>{const c=add(v,"div","","card");add(c,"p",k);LV.forEach((l,n)=>{const b=add(c,"button",l,"pill");b.onclick=()=>{A[i]=n;c.querySelectorAll("button").forEach(x=>x.setAttribute("aria-pressed",x===b))}})});
+const go=add(v,"button","احفظ التقييم","btn");go.onclick=()=>{if(SK.some((_,i)=>A[i]===undefined)){go.textContent="جاوب على الكل أول";return}P.push({d:new Date().toLocaleDateString("en-GB"),a:A});track(keep()?"انحفظ ✔ النتيجة بالأسفل.":"ما انحفظ بالجهاز، راح يروح إذا سديت الصفحة.")};
+if(!P.length)return;const last=P[P.length-1],c=add(v,"div","","card");c.style.marginTop="14px";add(c,"h2","آخر تقييم: "+last.d);
+if(P.length<2)add(c,"p","هاي نقطة البداية. قيّم مرة ثانية بعد أسبوعين حتى تطلع المقارنة.");else{const prev=P[P.length-2];add(c,"p","مقارنة بتقييم "+prev.d+":","s");SK.forEach((k,i)=>{const x=last.a[i]-prev.a[i];add(c,"p",(x>0?"⬆️ تحسن: ":x<0?"⬇️ تراجع: ":"➖ نفسه: ")+k)});add(c,"p","شارك النتيجة ويه المعهد. التغيير البطيء طبيعي، وإذا فقد مهارة كان يتقنها راجع مختص.","s")}
+const d=add(v,"button","امسح كل التقييمات","btn");d.onclick=()=>{if(d.textContent!=="متأكد؟ اضغط مرة ثانية"){d.textContent="متأكد؟ اضغط مرة ثانية";return}P=[];keep();track()}}
+const DM={"التنشئة الاجتماعية":"يسلّم بإيده لمن يرحبون بيه","اللغة":"يطلب المي بكلمة أو إشارة","المساعدة الذاتية":"يلبس الجوراب بمساعدة قليلة","المعرفي":"يطابق لونين متشابهين","الحركي":"يدخل خرز كبير بالخيط بإشرافك","استثارة الرضيع":"يلتفت لمصدر الصوت"};
+const BK={
+"التنشئة الاجتماعية":[["2-3 سنوات","ينتظر دوره بلعبة الطوبة","دحرجوا الطوبة بينكم وگول: دوري، دورك."],["1-2 سنة","يلوّح باي باي","سوّيها گدامه عند كل طلعة، وساعد إيده بالبداية."],["3-4 سنوات","يشارك لعبة ويه طفل ثاني","ابدي بلعبة بيها قطعتين، وامدحه من ينطي وحدة."]],
+"اللغة":[["2-3 سنوات","يطلب المي بكلمة","خلي المي گدامه، گل: مي، وانتظر قبل ما تنطيه."],["1-2 سنة","يأشر على غرض من تسميه","حط غرضين يعرفهم وگل: وين الكوب؟"],["3-4 سنوات","يحچي جملة من 3 كلمات","وسّع كلامه: أريد خبز، أريد خبز حار."]],
+"المساعدة الذاتية":[["2-3 سنوات","ينزع الجوراب","نزّله للكاحل وخليه يكمل، وقلل مساعدتك تدريجياً."],["1-2 سنة","يشرب من كوب","الزم الكوب وياه، وبعدين خفف إيدك."],["3-4 سنوات","يغسل إيده","علّمه خطوة خطوة بالصور عند المغسلة."]],
+"المعرفي":[["2-3 سنوات","يطابق لونين","حط صحنين بلونين وخليه يوزع المكعبات."],["1-2 سنة","يدور على لعبة مخفية","غطيها بقماشة گدامه وگول: وين راحت؟"],["3-4 سنوات","يعرف كبير وزغير","استخدم طوبتين واطلب وحدة وحدة."]],
+"الحركي":[["2-3 سنوات","يركب مكعبات فوگ بعض","ابدي بمكعبين وزيد واحد كل ما ينجح."],["1-2 سنة","يخربش بقلم عريض","ثبت الورقة وسوّي خط گدامه."],["3-4 سنوات","يقص خط بمقص أطفال","خط قصير وعريض، وأنت گاعد يمه."]],
+"استثارة الرضيع":[["0-4 أشهر","يتابع وجهك بعيونه","قرب وجهك وحرّكه ببطء يمين ويسار."],["4-8 أشهر","يلتفت لمصدر الصوت","هز خشخيشة من جهة بدون ما يشوفها."],["6-12 شهر","يمد إيده للعبة","قدّم اللعبة گدامه وانتظر، وشجعه."]]};
+let CUR="",G=[];try{G=JSON.parse(localStorage.getItem("plan"))||[]}catch(e){}
+function gs(){try{localStorage.setItem("plan",JSON.stringify(G));return true}catch(e){return false}}
+function plan(msg){tab("n6");v.innerHTML='';add(v,"h2","خطة أسبوعية");add(v,"span","مدرب البورتاج: مصطفى رشيد محي الدين","pill");add(v,"p","أسلوب مستوحى من بورتاج، مو المنهج الأصلي. اختار هدف صغير، درّب عليه يومياً 10 دقايق، وأشّر اليوم اللي نجح بيه. ينحفظ بجهازك بس.","s");if(msg)add(v,"p",msg,"s");
+const sel=add(v,"select","");sel.setAttribute("aria-label","المجال");sel.style.cssText="width:100%;font:inherit;padding:11px;border-radius:16px;background:var(--card);color:var(--ink);border:1.5px solid var(--line)";Object.keys(DM).forEach(k=>add(sel,"option",k));
+const inp=add(v,"input","");inp.setAttribute("aria-label","الهدف");const hint=()=>inp.placeholder="مثلاً: "+DM[sel.value];sel.onchange=hint;hint();
+if(CUR){sel.value=CUR;hint()}const bk=add(v,"div",""),show=()=>{bk.innerHTML="";add(bk,"p","بنك الأهداف (مسودة بانتظار مراجعة المدرب):","s");BK[sel.value].forEach(([age,t,how])=>{const c=add(bk,"div","","card");add(c,"span",age,"pill");add(c,"h2",t);add(c,"p",how,"s");add(c,"button","أضف للخطة","btn").onclick=()=>{G.push({m:sel.value,t,d:[]});plan(gs()?"انضاف للخطة، تلگاه بالأسفل.":"ما انحفظ بالجهاز.")}})};sel.onchange=()=>{CUR=sel.value;hint();show()};add(v,"button","أضف الهدف","btn").onclick=()=>{const t=inp.value.trim();if(!t)return;G.push({m:sel.value,t,d:[]});plan(gs()?"":"ما انحفظ بالجهاز.")};
+show();v.insertBefore(bk,null);G.forEach((g,i)=>{const c=add(v,"div","","card");c.style.marginTop="12px";add(c,"span",g.m,"pill");add(c,"h2",g.t);const n=add(c,"p","","s"),count=()=>{const k=g.d.filter(Boolean).length;n.textContent="نجح "+k+" من 7 أيام"+(k>=5?" · عاشت ايدكم، فكروا بهدف أصعب":"")};
+for(let j=0;j<7;j++){const b=add(c,"button",String(j+1),"pill");b.setAttribute("aria-label","اليوم "+(j+1));b.setAttribute("aria-pressed",!!g.d[j]);b.onclick=()=>{g.d[j]=!g.d[j];b.setAttribute("aria-pressed",g.d[j]);gs();count()}}count();
+const x=add(c,"button","حذف الهدف","btn");x.onclick=()=>{if(x.textContent==="حذف الهدف"){x.textContent="متأكد؟ اضغط مرة ثانية";return}G.splice(i,1);gs();plan()}});v.append(bk)}
+const K="diagnosticians";let S=[];try{S=JSON.parse(localStorage.getItem(K))||[]}catch(e){}
+function save(){try{localStorage.setItem(K,JSON.stringify(S));return true}catch(e){return false}}
+function people(){tab("n3");v.innerHTML='<h2>المشخصين</h2><p class="s">الأسماء تنحفظ بهذا الجهاز بس، وما يشوفها غيرك.</p><form id="fm"><input id="pn" required placeholder="الاسم"><input id="ps" required placeholder="الاختصاص"><input id="pw" placeholder="مكان العمل"><input id="pp" inputmode="tel" placeholder="رقم الحجز"><button class="btn">أضف</button></form><p id="msg" class="s"></p><div id="pl" style="margin-top:12px"></div>';
+$("fm").onsubmit=e=>{e.preventDefault();const x={n:$("pn").value.trim(),s:$("ps").value.trim(),w:$("pw").value.trim(),p:$("pp").value.trim()};if(!x.n||!x.s)return;S.push(x);const ok=save();people();if(!ok)$("msg").textContent="ما انحفظ بالجهاز، راح يروح إذا سديت الصفحة."};
+if(!S.length)$("pl").textContent="ماكو أسماء بعد.";
+S.forEach((x,i)=>{const c=document.createElement("div");c.className="card";[["h2",x.n],["p",x.s],["p",x.w],["p",x.p]].forEach(([t,val])=>{const el=document.createElement(t);el.textContent=val;c.append(el)});const d=document.createElement("button");d.textContent="حذف";d.style.background="var(--warn)";d.style.color="var(--wi)";d.onclick=()=>{if(d.textContent==="حذف"){d.textContent="متأكد؟ اضغط مرة ثانية";return}S.splice(i,1);save();people()};c.append(d);$("pl").append(c)})}
+function home(){tab("n1");v.innerHTML='<input id="q" aria-label="بحث" placeholder="دوّر باسم المركز أو الحي"><div class="chips" id="c"></div><div id="l"></div>';
+$("q").value=q;$("q").oninput=e=>{q=e.target.value;list()};
+F.forEach(x=>{const b=document.createElement("button");b.textContent=x;b.setAttribute("aria-pressed",x===f);b.onclick=()=>{f=x;home()};$("c").append(b)});list()}
+function list(){const l=$("l");l.innerHTML="";D.filter(d=>(f==="الكل"||d.t.includes(f))&&(d.n+d.a).includes(q.trim())).forEach(d=>{const b=document.createElement("button");b.className="card";b.innerHTML=`<h2>${d.n}</h2><p class="s">${d.a}</p><p>${d.t.map(x=>`<span class="pill">${x}</span>`).join("")}</p>${badge}`;b.onclick=()=>show(d);l.append(b)});if(!l.children.length)l.textContent="ماكو نتائج، جرّب فلتر ثاني."}
+function show(d){v.innerHTML=`<button id="b">رجوع</button><div class="card" style="margin-top:12px"><h2>${d.n}</h2>${badge}<p>${d.a}</p><p>${d.t.join(" · ")}</p>${d.p.map(p=>`<a class="btn" href="tel:${p}">${p}</a>`).join("")||'<p class="s">ماكو رقم بعد</p>'}<br><a class="btn" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(d.n+" الموصل")}">دوّر عالخريطة</a><a class="btn" target="_blank" rel="noopener" href="${d.u}">المصدر</a><p class="s">اتصل وتأكد من العنوان والخدمات والسعر والإجازة قبل الزيارة.</p></div>`;$("b").onclick=home;scrollTo(0,0)}
+function guide(){tab("n2");v.innerHTML='<h2>إذا شكيت بشي عند طفلك</h2><ol><li>اكتب ملاحظاتك: شنو لاحظت ومن أي عمر، وصوّر أمثلة.</li><li>راجع طبيب أطفال.</li><li>افحص السمع، خصوصاً إذا الكلام متأخر.</li><li>اطلب تقييم من مختص، التشخيص مو من الإنترنت.</li><li>قبل اختيار المركز اسأل عن الإجازة ومؤهلات الكادر وخطة الطفل.</li></ol>';scrollTo(0,0)}
+$("go").onclick=()=>$("wl").remove();$("n1").onclick=home;$("n2").onclick=guide;$("n3").onclick=people;$("n4").onclick=bot;$("n5").onclick=courses;$("n6").onclick=check;home();
+</script><script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js')</script>
+</body></html>
