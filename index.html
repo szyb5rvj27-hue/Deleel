@@ -146,19 +146,19 @@ W.forEach(([ic,w,t])=>{const b=add(g,"button","");b.style.cssText="border:2px so
 const note=add(v,"p","ماكو صوت؟ شيل وضع الصامت وارفع الصوت. إذا بقى ساكت، اقرأ الكلمة للطفل.","s")}
 const K="diagnosticians";let S=[];try{S=JSON.parse(localStorage.getItem(K))||[]}catch(e){}
 function save(){try{localStorage.setItem(K,JSON.stringify(S));return true}catch(e){return false}}
-// حط الرابطين هنا
-const FORM_URL="";   // رابط فورم التسجيل
-const SHEET_CSV="";  // رابط CSV لورقة "منشور"
-function csv(t){const R=[[""]];let q=false;for(let i=0;i<t.length;i++){const c=t[i],r=R[R.length-1];if(q){if(c!=='"')r[r.length-1]+=c;else if(t[i+1]==='"'){r[r.length-1]+='"';i++}else q=false}else if(c==='"')q=true;else if(c===",")r.push("");else if(c==="\n")R.push([""]);else if(c!=="\r")r[r.length-1]+=c}return R}
+const API="https://script.google.com/macros/s/AKfycbxJllpFDlhAHl8ZynhkhKzkoCG2g0svE8boVcnCI40nLT-2yQAmCT61vnvC-OQVrbBBPQ/exec";
 function person(box,[n,sp,w,ph]){const c=add(box,"div","","card");add(c,"h2",n);[sp,w].forEach(x=>{if(x)add(c,"p",x)});let t=(ph||"").replace(/[^0-9+]/g,"");if(/^7\d{9}$/.test(t))t="0"+t;if(t){const l=add(c,"a","📞 "+t,"btn");l.href="tel:"+t}}
 function people(){tab("n3");v.innerHTML="";add(v,"h2","المشخصين");
-if(FORM_URL){const l=add(v,"a","سجّل كمختص","btn");l.href=FORM_URL;l.target="_blank";l.rel="noopener";add(v,"p","الاسم يظهر للكل بعد المراجعة.","s")}
-const box=add(v,"div","");box.style.marginTop="12px";
-if(!SHEET_CSV){}
-else{add(box,"p","دا نحمّل الأسماء...","s");fetch(SHEET_CSV).then(r=>{if(!r.ok)throw 0;return r.text()}).then(t=>{box.innerHTML="";const rows=csv(t).slice(1).filter(r=>r[0].trim());if(!rows.length)add(box,"p","ماكو أسماء بعد.","s");rows.forEach(r=>person(box,r))}).catch(()=>{box.textContent="ما كدرنا نحمّل الأسماء، تأكد من النت وجرّب مرة ثانية."})}
+const box=add(v,"div","");box.style.marginTop="12px";add(box,"p","دا نحمّل الأسماء...","s");
+fetch(API).then(r=>r.json()).then(l=>{box.innerHTML="";if(!l.length)add(box,"p","ماكو أسماء بعد.","s");l.forEach(t=>person(box,[t.n,t.s,t.x,t.p]))}).catch(()=>{box.textContent="ما كدرنا نحمّل الأسماء، تأكد من النت وجرّب مرة ثانية."});
+add(v,"h2","سجّل كمختص");add(v,"p","يوصل طلبك لصاحب التطبيق، وبعد الموافقة يظهر اسمك ورقمك لكل المستخدمين.","s");
+const fm=add(v,"form","");const I=["الاسم","الاختصاص","مكان العمل","رقم الحجز 07XXXXXXXXX"].map((t,i)=>{const e=add(fm,"input","");e.placeholder=t;e.setAttribute("aria-label",t);e.required=i!==2;e.maxLength=80;return e});
+I[3].inputMode="tel";I[3].pattern="07[0-9]{9}";
+const lb=add(fm,"label","","s"),ok=add(lb,"input","");ok.type="checkbox";ok.required=true;ok.style.width="auto";lb.append(" أوافق على نشر هذي المعلومات");
+const btn=add(fm,"button","دز الطلب","btn");const msg=add(v,"p","","s");msg.setAttribute("role","status");
+fm.onsubmit=async e=>{e.preventDefault();const [n,sp,w,ph]=I.map(x=>x.value.trim());if(!n||!sp)return;btn.disabled=true;msg.textContent="ديندز...";
+try{const r=await fetch(API,{method:"POST",body:JSON.stringify({n,s:sp,x:w,p:ph})});if(!(await r.json()).ok)throw 0;fm.reset();msg.textContent="وصل طلبك، وينتظر الموافقة."}catch(err){msg.textContent="ما اندز الطلب، حاول مرة ثانية."}btn.disabled=false};
 let old=[];try{old=JSON.parse(localStorage.getItem("diagnosticians"))||[]}catch(e){}
-if(!FORM_URL){add(v,"p","الأسماء اللي تضيفها هنا تنحفظ بهذا الجهاز بس.","s");const fm=add(v,"form","");const I=["الاسم","الاختصاص","مكان العمل","رقم الحجز"].map((h,i)=>{const e=add(fm,"input","");e.placeholder=h;e.setAttribute("aria-label",h);e.required=i<2;return e});add(fm,"button","أضف","btn");const msg=add(v,"p","","s");
-fm.onsubmit=e=>{e.preventDefault();const [n,sp,w,ph]=I.map(x=>x.value.trim());if(!n||!sp)return;try{localStorage.setItem("diagnosticians",JSON.stringify([...old,{n,s:sp,w,p:ph}]));people()}catch(err){msg.textContent="ما انحفظ بالجهاز."}}}
 if(old.length){add(v,"h2","أسماء محفوظة بجهازك بس");old.forEach((x,i)=>{person(v,[x.n,x.s,x.w,x.p]);const d=add(v,"button","حذف "+x.n,"btn");d.style.margin="0 0 14px";d.onclick=()=>{if(!d.dataset.ok){d.dataset.ok=1;d.textContent="متأكد؟ اضغط مرة ثانية";return}old.splice(i,1);try{localStorage.setItem("diagnosticians",JSON.stringify(old))}catch(err){}people()}})}}
 function home(){tab("n1");v.innerHTML='<input id="q" aria-label="بحث" placeholder="دوّر باسم المركز أو الحي"><div class="chips" id="c"></div><div id="l"></div>';
 $("q").value=q;$("q").oninput=e=>{q=e.target.value;list()};
