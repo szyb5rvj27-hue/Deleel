@@ -142,8 +142,8 @@ const W=[["💧","مي","أريد مي"],["🍞","أكل","أريد أكل"],["�
 function say(t){if(!window.speechSynthesis)return false;speechSynthesis.cancel();const u=new SpeechSynthesisUtterance(t);u.lang="ar-SA";u.rate=.85;const ar=speechSynthesis.getVoices().find(x=>x.lang.startsWith("ar"));if(ar)u.voice=ar;speechSynthesis.speak(u);return true}
 function voice(){tab("");v.innerHTML='';add(v,"h2","صوتي");const big=add(v,"div","اضغط على صورة","card");big.style.cssText="text-align:center;font-size:30px;font-weight:800";big.setAttribute("aria-live","polite");
 const g=add(v,"div","");g.style.cssText="display:grid;grid-template-columns:repeat(3,1fr);gap:10px";
-W.forEach(([ic,w,t])=>{const b=add(g,"button","");b.style.cssText="border:2px solid var(--line);padding:12px 4px;border-radius:20px";add(b,"div",ic).style.fontSize="42px";add(b,"b",w);b.onclick=()=>{big.textContent=ic+" "+t;if(!say(t))note.textContent="هذا الجهاز ما يدعم النطق. اقرأ الكلمة للطفل."}});
-const note=add(v,"p","ماكو صوت؟ شيل وضع الصامت وارفع الصوت. إذا بقى ساكت، اقرأ الكلمة للطفل.","s")}
+W.forEach(([ic,w,t])=>{const b=add(g,"button","");b.style.cssText="border:2px solid var(--line);padding:12px 4px;border-radius:20px";add(b,"div",ic).style.fontSize="42px";add(b,"b",w);b.onclick=()=>{big.textContent=ic+" "+t}});
+add(v,"p","اقرأ الكلمة للطفل.","s")}
 const K="diagnosticians";let S=[];try{S=JSON.parse(localStorage.getItem(K))||[]}catch(e){}
 function save(){try{localStorage.setItem(K,JSON.stringify(S));return true}catch(e){return false}}
 const API="https://script.google.com/macros/s/AKfycbxJllpFDlhAHl8ZynhkhKzkoCG2g0svE8boVcnCI40nLT-2yQAmCT61vnvC-OQVrbBBPQ/exec";
