@@ -148,9 +148,18 @@ const K="diagnosticians";let S=[];try{S=JSON.parse(localStorage.getItem(K))||[]}
 function save(){try{localStorage.setItem(K,JSON.stringify(S));return true}catch(e){return false}}
 const API="https://script.google.com/macros/s/AKfycbxJllpFDlhAHl8ZynhkhKzkoCG2g0svE8boVcnCI40nLT-2yQAmCT61vnvC-OQVrbBBPQ/exec";
 function person(box,[n,sp,w,ph]){const c=add(box,"div","","card");add(c,"h2",n);[sp,w].forEach(x=>{if(x)add(c,"p",x)});let t=(ph||"").replace(/[^0-9+]/g,"");if(/^7\d{9}$/.test(t))t="0"+t;if(t){const l=add(c,"a","📞 "+t,"btn");l.href="tel:"+t}}
+function rate(card,t){if(!card)return;
+add(card,"p",t.count?"⭐ "+t.avg+" من 5 ("+t.count+" تقييم)":"ماكو تقييمات بعد","s");
+(t.c||[]).forEach(c=>add(card,"p","★".repeat(c.r)+" "+c.t,"s"));
+const fm=add(card,"form","");const st=add(fm,"select","");st.required=true;st.setAttribute("aria-label","التقييم");
+[["","اختار التقييم"],[5,"★★★★★"],[4,"★★★★"],[3,"★★★"],[2,"★★"],[1,"★"]].forEach(o=>{add(st,"option",o[1]).value=o[0]});
+const tx=add(fm,"input","");tx.maxLength=200;tx.placeholder="تعليقك (لا تكتب اسم الطفل)";
+const b=add(fm,"button","دز التقييم","btn");const m=add(card,"p","","s");m.setAttribute("role","status");
+fm.onsubmit=async e=>{e.preventDefault();b.disabled=true;m.textContent="ديندز...";
+try{const r=await fetch(API,{method:"POST",body:JSON.stringify({type:"rate",p:t.p,r:+st.value,t:tx.value.trim()})});if(!(await r.json()).ok)throw 0;fm.reset();m.textContent="وصل تقييمك، وينتظر الموافقة."}catch(err){m.textContent="ما اندز التقييم، حاول مرة ثانية."}b.disabled=false}}
 function people(){tab("n3");v.innerHTML="";add(v,"h2","المشخصين");
 const box=add(v,"div","");box.style.marginTop="12px";add(box,"p","دا نحمّل الأسماء...","s");
-fetch(API).then(r=>r.json()).then(l=>{box.innerHTML="";if(!l.length)add(box,"p","ماكو أسماء بعد.","s");l.forEach(t=>person(box,[t.n,t.s,t.x,t.p]))}).catch(()=>{box.textContent="ما كدرنا نحمّل الأسماء، تأكد من النت وجرّب مرة ثانية."});
+fetch(API).then(r=>r.json()).then(l=>{box.innerHTML="";if(!l.length)add(box,"p","ماكو أسماء بعد.","s");l.forEach(t=>{person(box,[t.n,t.s,t.x,t.p]);rate(box.lastElementChild,t)})}).catch(()=>{box.textContent="ما كدرنا نحمّل الأسماء، تأكد من النت وجرّب مرة ثانية."});
 add(v,"h2","سجّل كمختص");add(v,"p","يوصل طلبك لصاحب التطبيق، وبعد الموافقة يظهر اسمك ورقمك لكل المستخدمين.","s");
 const fm=add(v,"form","");const I=["الاسم","الاختصاص","مكان العمل","رقم الحجز 07XXXXXXXXX"].map((t,i)=>{const e=add(fm,"input","");e.placeholder=t;e.setAttribute("aria-label",t);e.required=i!==2;e.maxLength=80;return e});
 I[3].inputMode="tel";I[3].pattern="07[0-9]{9}";
