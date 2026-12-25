@@ -149,7 +149,7 @@ function save(){try{localStorage.setItem(K,JSON.stringify(S));return true}catch(
 const API="https://script.google.com/macros/s/AKfycbxJllpFDlhAHl8ZynhkhKzkoCG2g0svE8boVcnCI40nLT-2yQAmCT61vnvC-OQVrbBBPQ/exec";
 function person(box,[n,sp,w,ph]){const c=add(box,"div","","card");add(c,"h2",n);[sp,w].forEach(x=>{if(x)add(c,"p",x)});let t=(ph||"").replace(/[^0-9+]/g,"");if(/^7\d{9}$/.test(t))t="0"+t;if(t){const l=add(c,"a","📞 "+t,"btn");l.href="tel:"+t}}
 function rate(card,t){if(!card)return;
-add(card,"p",t.count?"⭐ "+t.avg+" من 5 ("+t.count+" تقييم)":"ماكو تقييمات بعد","s");
+add(card.querySelector("h2"),"span",t.count?" ⭐ "+Math.round(t.avg*20)+"% ("+t.count+" تقييم)":" ☆ جديد","s");
 (t.c||[]).forEach(c=>add(card,"p","★".repeat(c.r)+" "+c.t,"s"));
 const fm=add(card,"form","");const st=add(fm,"select","");st.required=true;st.setAttribute("aria-label","التقييم");
 [["","اختار التقييم"],[5,"★★★★★"],[4,"★★★★"],[3,"★★★"],[2,"★★"],[1,"★"]].forEach(o=>{add(st,"option",o[1]).value=o[0]});
